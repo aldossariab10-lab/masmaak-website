@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "channels": [
+    {
+      "id": "makkah",
+      "name_ar": "المسجد الحرام",
+      "name_en": "Al-Masjid Al-Haram",
+      "sub_ar": "قناة القرآن الكريم",
+      "sub_en": "Saudi Quran TV",
+      "image": "assets/images/live/haram.jpg",
+      "youtube_id": "IsJTAdC3-Jw",
+      "channel_id": "UCos52azQNBgW63_9uDJoPDA"
+    },
+    {
+      "id": "madinah",
+      "name_ar": "المسجد النبوي",
+      "name_en": "Al-Masjid An-Nabawi",
+      "sub_ar": "قناة السنة النبوية",
+      "sub_en": "Saudi Sunnah TV",
+      "image": "assets/images/live/nabawi.jpg",
+      "youtube_id": "10aUPlTW8wQ",
+      "channel_id": "UCROKYPep-UuODNwyipe6JMw"
+    }
+  ],
+  "radios": [
+    {
+      "id": "saudi",
+      "name_ar": "إذاعة القرآن الكريم",
+      "name_en": "Holy Quran Radio",
+      "sub_ar": "السعودية",
+      "sub_en": "Saudi Arabia",
+      "image": "assets/images/live/saudi.jpg",
+      "url": "https://stream.radiojar.com/0tpy1h0kxtzuv"
+    },
+    {
+      "id": "qatar",
+      "name_ar": "إذاعة القرآن الكريم",
+      "name_en": "Holy Quran Radio",
+      "sub_ar": "قطر",
+      "sub_en": "Qatar",
+      "image": "assets/images/live/qatar.jpg",
+      "url": "https://live.kwikmotion.com/qmcquranradiolive/quranradio/playlist.m3u8"
+    },
+    {
+      "id": "bahrain",
+      "name_ar": "إذاعة القرآن الكريم",
+      "name_en": "Holy Quran Radio",
+      "sub_ar": "البحرين 106.1",
+      "sub_en": "Bahrain 106.1",
+      "image": "assets/images/live/bahrain.jpg",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:radio-106-1_all/playlist.m3u8"
+    }
+  ]
+}
